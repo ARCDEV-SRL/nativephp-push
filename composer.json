@@ -17,7 +17,7 @@
     },
     "require": {
         "php": "^8.2",
-        "nativephp/mobile": "^3.2"
+        "nativephp/mobile": "^3.2 || ^4.0"
     },
     "suggest": {
         "google/auth": "Server-side only: required by Lumi\\NativePush\\Server\\FcmSender to mint FCM v1 tokens. Run `composer require google/auth` on the machine that SENDS pushes."
